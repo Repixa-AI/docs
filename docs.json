@@ -1,0 +1,114 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Repixa",
+  "colors": {
+    "primary": "#96ACFA",
+    "light": "#96ACFA",
+    "dark": "#96ACFA"
+  },
+  "favicon": {
+    "light": "/images/repixalogo.png",
+    "dark": "/images/repixalogo.png"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Repixa Docs",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "getting-started/introduction",
+              "getting-started/quickstart",
+              "getting-started/sandbox",
+              "getting-started/sandbox-setup"
+            ]
+          },
+          {
+            "group": "Agent Setup",
+            "pages": [
+              "agent-setup/knowledge-base",
+              "agent-setup/agent-info",
+              "agent-setup/customize-icp",
+              "agent-setup/customize"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/crm",
+              "integrations/calendar",
+              "integrations/slack",
+              "integrations/zapier"
+            ]
+          },
+          {
+            "group": "Analytics & Insights",
+            "pages": [
+              "analytics/overview"
+            ]
+          },
+          {
+            "group": "Security & Compliance",
+            "pages": [
+              "security/overview"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/faq",
+              "resources/changelog"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Documentation",
+          "href": "https://mintlify.com/docs",
+          "icon": "book-open-cover"
+        }
+      ]
+    }
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@repixa.io"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+     "copy",
+     "view",
+     "chatgpt",
+     "claude",
+     "perplexity",
+     "mcp",
+     "cursor",
+     "vscode"
+   ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/repixa_io",
+      "linkedin": "https://linkedin.com/company/repixa"
+    }
+  },
+  "logo": {
+    "light": "/images/repixa_logo.png",
+    "dark": "/images/repixa_logo.png"
+  }
+}

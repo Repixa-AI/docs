@@ -2,7 +2,7 @@
 
 This repository contains the official documentation for [Repixa](https://repixa.io).
 
-Repixa is an autonomous AI demo شلثرف that delivers live product demos by navigating the real product interface, explaining features, answering prospect questions, and qualifying leads in real time.
+Repixa is an autonomous AI demo that delivers live product demos by navigating the real product interface, explaining features, answering prospect questions, and qualifying leads in real time.
 
 ## Documentation
 

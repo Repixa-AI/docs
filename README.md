@@ -1,55 +1,77 @@
-# Mintlify Starter Kit
+# Repixa Documentation
 
-Use the starter kit to get your docs deployed and ready to customize.
+This repository contains the official documentation for [Repixa](https://repixa.io).
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+Repixa is an autonomous AI demo شلثرف that delivers live product demos by navigating the real product interface, explaining features, answering prospect questions, and qualifying leads in real time.
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## Documentation
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+The published documentation is available at:
 
-## AI-assisted writing
+[docs.repixa.ai](https://docs.repixa.io)
 
-Set up your AI coding tool to work with Mintlify:
+## Local development
+
+Install the Mintlify CLI:
 
 ```bash
-npx skills add https://mintlify.com/docs
+npm install -g mint
 ```
 
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
+Run the documentation locally from the directory containing `docs.json`:
 
-See the [AI tools guides](/ai-tools) for tool-specific setup.
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
+```bash
 mint dev
 ```
 
-View your local preview at `http://localhost:3000`.
+The local preview will be available at:
 
-## Publishing changes
+```text
+http://localhost:3000
+```
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+## Making changes
 
-## Need help?
+1. Create a new branch.
+2. Update or add the relevant documentation pages.
+3. Preview the changes locally using `mint dev`.
+4. Open a pull request.
+5. Merge the pull request into `main`.
 
-### Troubleshooting
+Changes pushed to the `main` branch are automatically deployed through the Mintlify GitHub integration.
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+## Repository structure
 
-### Resources
+```text
+.
+├── docs.json          # Mintlify configuration and navigation
+├── images/            # Documentation images and assets
+├── logo/              # Brand logos
+└── *.mdx              # Documentation pages
+```
+
+The exact structure may evolve as the documentation expands.
+
+## Troubleshooting
+
+Update the Mintlify CLI:
+
+```bash
+mint update
+```
+
+If a page returns a `404`, confirm that:
+
+- The page exists in the repository.
+- Its path is correctly included in `docs.json`.
+- The development server is running from the directory containing `docs.json`.
+
+## Resources
+
+- [Repixa website](https://repixa.io)
+- [Repixa documentation](https://docs.repixa.io)
 - [Mintlify documentation](https://mintlify.com/docs)
+
+## License
+
+Copyright © Repixa Inc. All rights reserved.
